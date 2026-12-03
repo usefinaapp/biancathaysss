@@ -1,0 +1,24 @@
+COMO COLOCAR O SITE NO AR (GitHub Pages)
+
+Este zip tem tudo pronto. Nao precisa mexer em nenhum arquivo.
+Conteudo: index.html (a pagina), pasta videos (todos os videos e fotos usados) e .nojekyll.
+
+PASSO A PASSO
+1. Descompacte este zip no computador.
+2. Entre em github.com e faca login.
+3. Clique em "+" (canto de cima) e depois em "New repository".
+4. Em "Repository name" escreva um nome, por exemplo: bio. Deixe como Public. Clique em "Create repository".
+5. Na tela seguinte clique em "uploading an existing file".
+6. Abra a pasta descompactada e selecione TUDO que esta dentro dela (index.html, a pasta videos e o arquivo .nojekyll). Arraste para a janela do GitHub.
+   Importante: arraste o CONTEUDO da pasta, e nao a pasta que contem tudo. O index.html precisa ficar na raiz.
+   Se o .nojekyll nao aparecer no seu computador, pode ignorar, o site funciona sem ele.
+7. Espere terminar o envio (os videos pesam cerca de 30 MB, pode levar alguns minutos). Clique em "Commit changes".
+8. Clique em "Settings" (menu do repositorio), depois em "Pages" (menu da esquerda).
+9. Em "Build and deployment", em "Source", escolha "Deploy from a branch". Em "Branch" escolha "main" e a pasta "/ (root)". Clique em "Save".
+10. Espere 1 a 3 minutos e atualize a pagina de Settings > Pages. Vai aparecer o link do site, parecido com: https://SEU-USUARIO.github.io/bio/
+11. Abra o link pelo celular e pelo computador para conferir. Depois coloque esse link na bio do Instagram.
+
+SE ALGO NAO APARECER
+- Videos em branco: confira se a pasta "videos" foi enviada junto com o index.html.
+- Pagina nao abre: espere mais alguns minutos e atualize.
+- Atualizou algum arquivo e nao mudou: limpe o cache do navegador ou abra em aba anonima.
